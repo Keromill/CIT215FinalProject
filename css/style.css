@@ -1,0 +1,97 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+header {
+    width: 100%;
+    background-color: #3B4861;
+    height: fit-content;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0px;
+    color: white;
+    text-align: center;
+    font-size: xx-large;
+    padding: 10px;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+    gap: 10px;
+}
+
+article {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+}
+
+.card {
+    flex: 1 1 300px;
+    max-width: 300px;
+    height: fit-content;
+    min-height: 200px;
+    background-color: #9BB3E0;
+    margin: 5px;
+    font-size: medium;
+    color: #3B4861;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 20px;
+    border: 5px solid #3B4861;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    max-width: 200px;
+    flex: 1 1 300px;
+}
+
+.textBox {
+    flex: 1 1 300px;
+    max-width: 100%;
+    height: fit-content;
+    background-color: #9BB3E0;
+    margin: 5px;
+    font-size: medium;
+    color: #3B4861;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 20px;
+    border: 5px solid #3B4861;
+    flex-direction: column;
+    justify-content: center;
+}
+
+button {
+    background-color: #E0A49A;
+    color: #3B4861;
+    font-size: small;
+    margin: 10px;
+}
+
+.close {
+    font-size: x-small;
+    margin: 3px;
+    padding-left: 3px;
+    padding-right: 3px;
+}
+
+.create {
+    font-size: medium;
+    margin: 0px;
+    border-radius: 20px;
+}
